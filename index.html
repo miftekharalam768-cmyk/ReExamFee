@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>College Fee Receipt</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #ddd;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .receipt {
+        width: 800px;
+        margin: 30px auto;
+        background: #dcdcff;
+        padding: 30px 40px;
+        border-radius: 10px;
+        box-sizing: border-box;
+    }
+
+    .header {
+        text-align: center;
+    }
+
+    .header img {
+        width: 90px;
+        float: left;
+    }
+
+    .college-name {
+        color: red;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    .college-sub {
+        font-size: 14px;
+        margin-top: 5px;
+    }
+
+    .ugc {
+        font-weight: bold;
+        margin-top: 5px;
+    }
+
+    .clear {
+        clear: both;
+    }
+
+    .details {
+        margin-top: 40px;
+        font-size: 18px;
+        line-height: 35px;
+    }
+
+    .row {
+        display: flex;
+        justify-content: space-between;
+        max-width: 650px;
+    }
+
+    .label {
+        font-weight: bold;
+    }
+
+    .amount {
+        font-size: 20px;
+        font-weight: bold;
+    }
+
+    .signature {
+        margin-top: 80px;
+        text-align: right;
+        font-size: 18px;
+        font-weight: bold;
+    }
+
+    @media (max-width: 850px) {
+        .receipt {
+            width: 95%;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="receipt">
+
+    <div class="header">
+        <!-- Logo replace kar sakte ho -->
+        <img src="siet.png" alt="College Logo">
+
+        <div class="college-name">SIDDHARTHA</div>
+        <div class="college-name" style="font-size:22px;">
+            INSTITUTE OF ENGINEERING & TECHNOLOGY
+        </div>
+
+        <div class="college-sub">
+            (Approved by AICTE, Affiliated to JNTUH, Accredited by NAAC ‘A+’ & NBA)
+        </div>
+        <div class="ugc">UGC AUTONOMOUS</div>
+        <div class="clear"></div>
+    </div>
+
+    <div class="details">
+        <div><span class="label">Receipt No:</span> SIE193851</div>
+        <div><span class="label">Student Name:</span> MD IFTEKHAR ALAM</div>
+        <div><span class="label">Father's Name:</span> MD JUNAID ALAM</div>
+        <div><span class="label">Class & Year:</span> CSE - 4th Semester II</div>
+        <div><span class="label">Roll No:</span> 22TP1A05B0</div>
+        <div><span class="label">Purpose:</span> Exam fee(SEM-II, 4th Year)</div>
+
+
+        <div class="row">
+            <div><span class="label">Amount:</span></div>
+            <div class="amount">₹3000.00</div>
+
+        </div>
+
+        <div><span class="label">In Words:</span> Three thousand only</div>
+        <div><span class="label">Date:</span> 04-04-2026</div>
+    </div>
+
+    <div class="signature">
+        Signature
+    </div>
+
+</div>
+
+</body>
+</html>
